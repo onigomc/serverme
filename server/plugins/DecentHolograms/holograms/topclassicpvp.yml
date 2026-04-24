@@ -1,0 +1,40 @@
+location: world:16.449:71.000:71.544
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lDUELS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Elo &7ClassicPvP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_elo_classicpvpcopy1%: %strikepractice_top_elo_classicpvpcopy1_value% &7Elo'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_elo_classicpvpcopy2%: %strikepractice_top_elo_classicpvpcopy2_value% &7Elo'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_elo_classicpvpcopy3%: %strikepractice_top_elo_classicpvpcopy3_value% &7Elo'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_elo_classicpvpcopy4%: %strikepractice_top_elo_classicpvpcopy4_value% &7Elo'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_elo_classicpvpcopy5%: %strikepractice_top_elo_classicpvpcopy5_value% &7Elo'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_elo_classicpvpcopy6%: %strikepractice_top_elo_classicpvpcopy6_value% &7Elo'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_elo_classicpvpcopy7%: %strikepractice_top_elo_classicpvpcopy7_value% &7Elo'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_elo_classicpvpcopy8%: %strikepractice_top_elo_classicpvpcopy8_value% &7Elo'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_elo_classicpvpcopy9%: %strikepractice_top_elo_classicpvpcopy9_value% &7Elo'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_elo_classicpvpcopy10%: %strikepractice_top_elo_classicpvpcopy10_value% &7Elo'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&eYour Elo: &7%strikepractice_elo_classicpvpcopy%'
+    height: 0.3
+  actions: {}

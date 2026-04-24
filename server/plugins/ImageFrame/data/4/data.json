@@ -1,0 +1,374 @@
+{
+  "type": "imageframe:url_static",
+  "index": 4,
+  "name": "posters",
+  "url": "https://i.imgur.com/waxJJ58.png",
+  "width": 9,
+  "height": 8,
+  "ditheringType": "nearest-color",
+  "creator": "c04c9c1b-2472-3e47-a8e7-156b1e7e150d",
+  "hasAccess": {},
+  "creationTime": 1776798766151,
+  "mapdata": [
+    {
+      "mapid": 236,
+      "image": "0.png",
+      "markers": []
+    },
+    {
+      "mapid": 237,
+      "image": "1.png",
+      "markers": []
+    },
+    {
+      "mapid": 238,
+      "image": "2.png",
+      "markers": []
+    },
+    {
+      "mapid": 239,
+      "image": "3.png",
+      "markers": []
+    },
+    {
+      "mapid": 240,
+      "image": "4.png",
+      "markers": []
+    },
+    {
+      "mapid": 241,
+      "image": "5.png",
+      "markers": []
+    },
+    {
+      "mapid": 242,
+      "image": "6.png",
+      "markers": []
+    },
+    {
+      "mapid": 243,
+      "image": "7.png",
+      "markers": []
+    },
+    {
+      "mapid": 244,
+      "image": "8.png",
+      "markers": []
+    },
+    {
+      "mapid": 245,
+      "image": "9.png",
+      "markers": []
+    },
+    {
+      "mapid": 246,
+      "image": "10.png",
+      "markers": []
+    },
+    {
+      "mapid": 247,
+      "image": "11.png",
+      "markers": []
+    },
+    {
+      "mapid": 248,
+      "image": "12.png",
+      "markers": []
+    },
+    {
+      "mapid": 249,
+      "image": "13.png",
+      "markers": []
+    },
+    {
+      "mapid": 250,
+      "image": "14.png",
+      "markers": []
+    },
+    {
+      "mapid": 251,
+      "image": "15.png",
+      "markers": []
+    },
+    {
+      "mapid": 252,
+      "image": "16.png",
+      "markers": []
+    },
+    {
+      "mapid": 253,
+      "image": "17.png",
+      "markers": []
+    },
+    {
+      "mapid": 254,
+      "image": "18.png",
+      "markers": []
+    },
+    {
+      "mapid": 255,
+      "image": "19.png",
+      "markers": []
+    },
+    {
+      "mapid": 256,
+      "image": "20.png",
+      "markers": []
+    },
+    {
+      "mapid": 257,
+      "image": "21.png",
+      "markers": []
+    },
+    {
+      "mapid": 258,
+      "image": "22.png",
+      "markers": []
+    },
+    {
+      "mapid": 259,
+      "image": "23.png",
+      "markers": []
+    },
+    {
+      "mapid": 260,
+      "image": "24.png",
+      "markers": []
+    },
+    {
+      "mapid": 261,
+      "image": "25.png",
+      "markers": []
+    },
+    {
+      "mapid": 262,
+      "image": "26.png",
+      "markers": []
+    },
+    {
+      "mapid": 263,
+      "image": "27.png",
+      "markers": []
+    },
+    {
+      "mapid": 264,
+      "image": "28.png",
+      "markers": []
+    },
+    {
+      "mapid": 265,
+      "image": "29.png",
+      "markers": []
+    },
+    {
+      "mapid": 266,
+      "image": "30.png",
+      "markers": []
+    },
+    {
+      "mapid": 267,
+      "image": "31.png",
+      "markers": []
+    },
+    {
+      "mapid": 268,
+      "image": "32.png",
+      "markers": []
+    },
+    {
+      "mapid": 269,
+      "image": "33.png",
+      "markers": []
+    },
+    {
+      "mapid": 270,
+      "image": "34.png",
+      "markers": []
+    },
+    {
+      "mapid": 271,
+      "image": "35.png",
+      "markers": []
+    },
+    {
+      "mapid": 272,
+      "image": "36.png",
+      "markers": []
+    },
+    {
+      "mapid": 273,
+      "image": "37.png",
+      "markers": []
+    },
+    {
+      "mapid": 274,
+      "image": "38.png",
+      "markers": []
+    },
+    {
+      "mapid": 275,
+      "image": "39.png",
+      "markers": []
+    },
+    {
+      "mapid": 276,
+      "image": "40.png",
+      "markers": []
+    },
+    {
+      "mapid": 277,
+      "image": "41.png",
+      "markers": []
+    },
+    {
+      "mapid": 278,
+      "image": "42.png",
+      "markers": []
+    },
+    {
+      "mapid": 279,
+      "image": "43.png",
+      "markers": []
+    },
+    {
+      "mapid": 280,
+      "image": "44.png",
+      "markers": []
+    },
+    {
+      "mapid": 281,
+      "image": "45.png",
+      "markers": []
+    },
+    {
+      "mapid": 282,
+      "image": "46.png",
+      "markers": []
+    },
+    {
+      "mapid": 283,
+      "image": "47.png",
+      "markers": []
+    },
+    {
+      "mapid": 284,
+      "image": "48.png",
+      "markers": []
+    },
+    {
+      "mapid": 285,
+      "image": "49.png",
+      "markers": []
+    },
+    {
+      "mapid": 286,
+      "image": "50.png",
+      "markers": []
+    },
+    {
+      "mapid": 287,
+      "image": "51.png",
+      "markers": []
+    },
+    {
+      "mapid": 288,
+      "image": "52.png",
+      "markers": []
+    },
+    {
+      "mapid": 289,
+      "image": "53.png",
+      "markers": []
+    },
+    {
+      "mapid": 290,
+      "image": "54.png",
+      "markers": []
+    },
+    {
+      "mapid": 291,
+      "image": "55.png",
+      "markers": []
+    },
+    {
+      "mapid": 292,
+      "image": "56.png",
+      "markers": []
+    },
+    {
+      "mapid": 293,
+      "image": "57.png",
+      "markers": []
+    },
+    {
+      "mapid": 294,
+      "image": "58.png",
+      "markers": []
+    },
+    {
+      "mapid": 295,
+      "image": "59.png",
+      "markers": []
+    },
+    {
+      "mapid": 296,
+      "image": "60.png",
+      "markers": []
+    },
+    {
+      "mapid": 297,
+      "image": "61.png",
+      "markers": []
+    },
+    {
+      "mapid": 298,
+      "image": "62.png",
+      "markers": []
+    },
+    {
+      "mapid": 299,
+      "image": "63.png",
+      "markers": []
+    },
+    {
+      "mapid": 300,
+      "image": "64.png",
+      "markers": []
+    },
+    {
+      "mapid": 301,
+      "image": "65.png",
+      "markers": []
+    },
+    {
+      "mapid": 302,
+      "image": "66.png",
+      "markers": []
+    },
+    {
+      "mapid": 303,
+      "image": "67.png",
+      "markers": []
+    },
+    {
+      "mapid": 304,
+      "image": "68.png",
+      "markers": []
+    },
+    {
+      "mapid": 305,
+      "image": "69.png",
+      "markers": []
+    },
+    {
+      "mapid": 306,
+      "image": "70.png",
+      "markers": []
+    },
+    {
+      "mapid": 307,
+      "image": "71.png",
+      "markers": []
+    }
+  ]
+}

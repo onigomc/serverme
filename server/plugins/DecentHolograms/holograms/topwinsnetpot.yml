@@ -1,0 +1,40 @@
+location: world:-8.490:71.000:63.498
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lWINS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Wins &cNetPotPvP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_wins_netpotpvpcopy1%: %strikepractice_top_wins_netpotpvpcopy1_value% &7Wins'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_wins_netpotpvpcopy2%: %strikepractice_top_wins_netpotpvpcopy2_value% &7Wins'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_wins_netpotpvpcopy3%: %strikepractice_top_wins_netpotpvpcopy3_value% &7Wins'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_wins_netpotpvpcopy4%: %strikepractice_top_wins_netpotpvpcopy4_value% &7Wins'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_wins_netpotpvpcopy5%: %strikepractice_top_wins_netpotpvpcopy5_value% &7Wins'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_wins_netpotpvpcopy6%: %strikepractice_top_wins_netpotpvpcopy6_value% &7Wins'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_wins_netpotpvpcopy7%: %strikepractice_top_wins_netpotpvpcopy7_value% &7Wins'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_wins_netpotpvpcopy8%: %strikepractice_top_wins_netpotpvpcopy8_value% &7Wins'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_wins_netpotpvpcopy9%: %strikepractice_top_wins_netpotpvpcopy9_value% &7Wins'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_wins_netpotpvpcopy10%: %strikepractice_top_wins_netpotpvpcopy10_value% &7Wins'
+    height: 0.3
+  - content: ' '
+    height: 0.3
+  - content: '&eYour Wins: &7%strikepractice_wins_netpotpvpcopy%'
+    height: 0.3
+  actions: {}

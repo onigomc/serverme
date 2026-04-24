@@ -1,0 +1,40 @@
+location: world:18.297:71.000:66.473
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lWINS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Wins &7ClassicPvP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_wins_classicpvp1%: %strikepractice_top_wins_classicpvp1_value% &7Wins'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_wins_classicpvp2%: %strikepractice_top_wins_classicpvp2_value% &7Wins'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_wins_classicpvp3%: %strikepractice_top_wins_classicpvp3_value% &7Wins'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_wins_classicpvp4%: %strikepractice_top_wins_classicpvp4_value% &7Wins'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_wins_classicpvp5%: %strikepractice_top_wins_classicpvp5_value% &7Wins'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_wins_classicpvp6%: %strikepractice_top_wins_classicpvp6_value% &7Wins'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_wins_classicpvp7%: %strikepractice_top_wins_classicpvp7_value% &7Wins'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_wins_classicpvp8%: %strikepractice_top_wins_classicpvp8_value% &7Wins'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_wins_classicpvp9%: %strikepractice_top_wins_classicpvp9_value% &7Wins'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_wins_classicpvp10%: %strikepractice_top_wins_classicpvp10_value% &7Wins'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&eYour Wins: &7%strikepractice_wins_classicpvp%'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,61 @@
+# SpikeMotd V2.2
+# By SpikeSpigot Team
+# If you have any questions or comments, you can share them with us on Discord.
+# Discord » https://discord.gg/PRHdKSgf8F
+# SpigotLink » https://www.spigotmc.org/resources/spike-motd-a-simple-motd-1-9-1-21-5.123988/
+#
+#     RATE THIS PLUGIN PLEASE <3
+#
+# Support Hex Color : Example (#FF0000)
+#
+Motd: # Works when Maintenance Mode is off
+  Line1: '        &e&lMINECYLORIA &7Network &a1.20 - Latest'
+  Line2: '  &d&lJoin Now &7| &fDuels Arena &aranked &7and &eunranked'
+Maintenance: # if whitelist enabled
+  Mode: true # true or false
+  Line1: '&c&lMINECYLORIA &7Maintenance'
+  Line2: '&fWe are performing scheduled improvements.'
+  KickMessage: # #ff0000
+    - '&e&lMINECYLORIA'
+    - ''
+    - '&fThe server is currently undergoing maintenance.'
+    - '&7We are working hard to improve your experience.'
+    - ''
+    - '&6&lDISCORD'
+    - '&ehttps://discord.gg/yourlinkhere'
+    - ''
+    - '&7Thank you for your patience.'
+PlayerSlot:
+  Mode: true
+  Format: '&7● &f{online} &7/ &f{max}'
+MaxPlayer:
+  Modern: true # One seed will be added to Max Player for each person who joins
+  MaxPlayer: 10000 # the number of maxplayer
+FakePlayer:
+  Mode: true
+  Number: 100
+Hover: # {max} {online} #ff0000
+  - '&e&lMINECYLORIA &7Network'
+  - '&fCompetitive PvP &7| &aDuels Arena'
+  - ''
+  - '&7Status: &aOnline'
+  - '&7Players: &e{online} &7/ &e{max}'
+  - ''
+  - '&bClick to join and start your legacy!'
+JoinMode:
+  Title: false
+  Message: false
+  UpdateChecker: true
+JoinEvents:
+  Title: '&6&lWELCOME'
+  SubTitle: '&a{player} &eTo The Server'
+  Message: # [player} #ff0000
+    - '&7&m-------------------------------------'
+    - ''
+    - '&eWelcome &6{player} &eTo The &6&lServerName'
+    - '&r'
+    - ' &6&lDiscord &7» &ehttps://www.example.com'
+    - ' &6&lShop &7» &ehttps://www.example.com'
+    - ' &6&lWebsite &7» &ehttps://www.example.com'
+    - ''
+    - '&7&m--------------------------------------'

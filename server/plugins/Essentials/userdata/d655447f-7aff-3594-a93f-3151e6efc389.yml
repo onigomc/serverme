@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1776789527028
+  login: 1776789299551
+money: '0'
+last-account-name: Moasudo
+lastlocation:
+  world: e4ffb02b-7620-4695-af0d-ead2244aed4e
+  world-name: world
+  x: 1.5
+  y: 67.0
+  z: -5.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: e4ffb02b-7620-4695-af0d-ead2244aed4e
+  world-name: world
+  x: -0.86184247519771
+  y: 78.0
+  z: -20.2661595250705
+  yaw: -6.000030517578125
+  pitch: 25.800086975097656

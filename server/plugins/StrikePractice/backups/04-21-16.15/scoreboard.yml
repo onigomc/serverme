@@ -1,0 +1,147 @@
+#                                             #
+# ---------------------------------------------#
+# Scoreboard                                  #
+# ---------------------------------------------#
+#                                             #
+# Check spigotmc page for placeholders and help with [display=true/false] function if needed
+scoreboard:
+  enabled: true
+  # In ticks
+  update-time: 20
+  # When the player has the 'default' scoreboard
+  lobby-update-time: 100
+  disabled-worlds:
+    - 'exampleWorld'
+  # Try this if the scoreboard conflicts with other scoreboard/tag/tab plugins
+  # 'false' has better performance
+  sync-set: true
+  # Should the scoreboard be updated just after a player teleports
+  # Results in a smooth scoreboard updating when joining games and fights
+  teleport-update: true
+  # Should the enderpearl cooldown be displayed only during fight
+  enderpearl-cooldown-only-in-fight: true
+  # Title of the scoreboard
+  title: '&a&lARENAPVP'
+  
+  # Default Scoreboard Layout
+  default:
+    - ''
+    - '&fUser&7: &e<player>'
+    - '&fRanks: %luckperms_prefix%'
+    - '&fTiers&7: &b<elo_rank>'
+    - '&fGlobal Elo&7: &6<global_elo>'
+    - '&fIn Queue&7: &a<in_queue>'
+    - ''
+    - '&fPing&7: &a<ping>ms'
+    - '&fPlayers&7: &d<players>'
+    - '' 
+    - '&7play.minecyloria.fun'
+  duel:
+    - ''
+    - '&fRound &e<round> [display=<is_bestof>]'
+    - '&fYou&7: &e<own_wins> [display=<is_bestof>]'
+    - '&fThey&7: &e<opponent_wins> [display=<is_bestof>]'
+    - '&fDuration&7: &e<duration>'
+    - '&fOpponent&7: &e<opponent>'
+    - '&fHits (Boxing)&7: [display=<is_boxing>]'
+    - ' &fYou&7: &e<hits>/100 [display=<is_boxing>]'
+    - ' &fThey&7: &e<hits_opponent>/100 [display=<is_boxing>]'
+    - '&fPing&7: &e<ping>ms &7| &fCPS&7: &e<cps>'
+    - '&fEnemy&7: &e<opponent_ping>ms &7| &fCPS&7: &e<opponent_cps>'
+    - '&r '
+    - '&7play.minecyloria.fun'
+  party-ffa:
+    - '&7&m------------&7&m------------'
+    - '&6Party FFA'
+    - '&fPlayers Left&7: &e<enemy_team_left>&f/&e<party_members>'
+    - '&fFight duration&7: &e<duration>'
+    - '&7&m------------------------[display=!<is_enderpearl_cooldown>]'
+  party-split:
+    - '&7&m------------&7&m------------'
+    - '&6Party Split'
+    - '&fYour Team Left&7: &e<own_team_left>&f/&e<own_team_members>'
+    - '&fEnemy Team Left&7: &e<enemy_team_left>&f/&e<enemy_team_members>'
+    - '&fFight duration&7: &e<duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  party-vs-bots:
+    - '&7&m------------&7&m------------'
+    - '&6Party Vs Bots'
+    - '&fPlayers Left&7: &e<own_team_left>&f/&e<own_team_members>'
+    - '&fBots Left&7: &e<enemy_team_left>&f/&e<enemy_team_members>'
+    - '&fFight duration&7: &e<duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  party-vs-party:
+    - '&7&m------------&7&m------------'
+    - '&6Party Vs Party'
+    - '&fEnemy Team&7: &e<enemy_team_owner>&f''s Party'
+    - ''
+    - '&fYour Team Left&7: &e<own_team_left>&f/&e<party_members>'
+    - '&fEnemy Team Left&7: &e<enemy_team_left>&f/&e<enemy_team_members>'
+    - '&fFight duration&7: &e<duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  brackets:
+    - '&7&m------------&7&m------------'
+    - '&6Brackets'
+    - '&e<current_fight_player1> &f(&e<player1_ping> ms&f)[display=<brackets_started>]'
+    - '&fvs[display=<brackets_started>]'
+    - '&e<current_fight_player2> &f(&e<player2_ping> ms&f)[display=<brackets_started>]'
+    - '&fPlayers&7: &e<players_left>/<total_players>'
+    - '&fFight Duration&7: &e<duration>'
+    - '&fEvent Duration&7: &e<total_duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  sumo:
+    - '&7&m------------&7&m------------'
+    - '&6Sumo'
+    - '&e<current_fight_player1> &f(&e<player1_ping> ms&f)[display=<sumo_started>]'
+    - '&fvs[display=<sumo_started>]'
+    - '&e<current_fight_player2> &f(&e<player2_ping> ms&f)[display=<sumo_started>]'
+    - '&fPlayers&7: &e<players_left>&7/&e<total_players>'
+    - '&fFight Duration&7: &e<duration>[display=<sumo_started>]'
+    - '&fEvent Duration&7: &e<total_duration>[display=<sumo_started>]'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  juggernaut:
+    - '&7&m------------&7&m------------'
+    - '&6Juggernaut&7: &e<juggernaut>'
+    - '&fEvent Duration&7: &e<total_duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  lms:
+    - '&7&m------------&7&m------------'
+    - '&6Last Man Standing'
+    - '&fPlayers Left&7: &e<alive>&f/&e<lms_players>'
+    - '&fEvent Duration&7: &e<total_duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  koth:
+    - '&7&m------------&7&m------------'
+    - '&6King of The Hill'
+    - '&fCapper&7: &e<capper> &f(&e<capper_team>&f)'
+    - '&fTimer&7: &e<timer>'
+    - '&fEvent Duration&7: &e<total_duration>'
+    - '&7&m----------&7&m--------------[display=!<is_enderpearl_cooldown>]'
+  queue:
+    - ''
+    - '&fKit&7: &e<kit>'
+    - '&fRange&7: &e<search_range1>&7-&e<search_range2>'
+    - '&fWaited&7: &e<wait_time>'
+    - '&fIn Queue&7: &e<in_queue>'
+    - '&r '
+    - '&7play.minecyloria.fun'
+  spectator:
+    - ''
+    - '&6&lSPECTATING'
+    - '&fArena&7: &e<arena>'
+    - '&fKit&7: &e<kit>'
+    - '&fRound&7: &e<round>&7/&e<total_rounds>[display=<is_bestof>]'
+    - '&fTeam 1&7: &e<own_team_left>'
+    - '&fTeam 2&7: &e<enemy_team_left>'
+    - '&fDuration&7: &e<duration>'
+    - '&r '
+    - '&7play.minecyloria.fun'
+  # this will be appended in the scoreboard whenever the player is in a party
+  party-addition:
+    - '&fParty Owner&7: &e<party_owner>'
+    - '&fParty Members&7:  &e<party_members>'
+    - '&7&m--------------&7&m------------'
+  # this will be appended if the player is on enderpearl cooldown
+  enderpearl-cooldown-addition:
+    - '&fPearl Cooldown&7: &e<enderpearl_cooldown>'
+    - '&7&m---------&7&m-----&7&m----------'

@@ -1,0 +1,55 @@
+arenas:
+- ==: Arena
+  loc2:
+    ==: Location
+    world: Arenas
+    x: 50.20447906064567
+    y: 1.379805668036531
+    z: 105.47639008712123
+    pitch: 4.8000073
+    yaw: -179.84981
+  corner1:
+    ==: Location
+    world: Arenas
+    x: 112.89590182410697
+    y: 42.35298956008606
+    z: 153.34737424625587
+    pitch: 39.000023
+    yaw: 132.45032
+  corner2:
+    ==: Location
+    world: Arenas
+    x: -6.125568552255082
+    y: -18.175942862598472
+    z: -4.37040714798665
+    pitch: -12.899922
+    yaw: -45.449734
+  loc1:
+    ==: Location
+    world: Arenas
+    x: 50.13468922923969
+    y: 0.295465015809194
+    z: 36.13648103245151
+    pitch: 12.899983
+    yaw: 0.89993286
+  display-name: null
+  center:
+    ==: Location
+    world: Arenas
+    x: 50.34500462067412
+    y: 0.3685172798598242
+    z: 70.97910612277462
+    pitch: 10.35003
+    yaw: 1.0504841
+  name: classic
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WHITE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["classic"]}'
+  kits:
+  - classicpvp
+  - classicpvpcopy

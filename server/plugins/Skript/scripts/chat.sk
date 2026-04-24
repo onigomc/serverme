@@ -1,0 +1,35 @@
+on chat:
+    # 1. Cooldown Logic
+    if player does not have permission "chat.cooldown.bypass":
+        if player has permission "chat.cooldown.premium":
+            set {_cooldown} to 1 second
+        else:
+            set {_cooldown} to 3 seconds
+
+        if {lastchat::%uuid of player%} is set:
+            set {_time_diff} to difference between now and {lastchat::%uuid of player%}
+            if {_time_diff} < {_cooldown}:
+                cancel event
+                set {_remaining} to difference between {_cooldown} and {_time_diff}
+                send "&e&lCHAT &c/ &7Please wait &f%{_remaining}% &7before chatting again!" to player
+                stop
+
+    # Update timestamp
+    set {lastchat::%uuid of player%} to now
+
+    # 2. Chat Formatting
+    cancel event
+    
+    # Ambil placeholder
+    set {_rank} to placeholder "strikepractice_elo_rank" from player
+    set {_prefix} to placeholder "luckperms_prefix" from player
+    
+    # Bersihkan jika placeholder menghasilkan teks "<none>"
+    if {_rank} is "<none>":
+        set {_rank} to ""
+    if {_prefix} is "<none>":
+        set {_prefix} to ""
+        
+    # Mengirim pesan
+    # Tag sudah dihapus dari format
+    broadcast colored "%{_rank}% %{_prefix}% %player% &f%message%"

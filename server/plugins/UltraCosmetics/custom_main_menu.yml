@@ -1,0 +1,73 @@
+# If true, UC will use this file to make the main menu.
+# Otherwise, UC will generate the main menu itself like it's always done.
+Enabled: true
+
+# Number of slots in the menu. Must be divisible by 9 and be between 9-54 (inclusive)
+Size: 54
+# Available button types:
+# Command, ClearCosmetic, Keys, OpenChest, OpenCosmeticMenu, RenamePet, ToggleGadgets, ToggleMorphSelfView
+# The only buttons that require more information than the Type field are Command and OpenCosmeticMenu.
+# OpenCosmeticMenu requires a key Menu that references a Category of menu to open.
+# Command runs a command as console when clicked, and is defined like this:
+# (Any options can be omitted except Type (of course) and Material)
+# '0':
+#   Type: Command
+#   Material: BEDROCK
+#   Amount: 1
+#   Name: '<aqua>Cool bedrock'
+#   Lore:
+#   - "Lore line 1"
+#   - "Lore line 2 (and so on)"
+#   CustomModelData: 50
+#   CloseAfterClick: true
+#   Command: "sudo %player% c:Hello world!"
+#
+# Slots are numbered starting from 0, so like:
+#  0  1  2  3  4  5  6  7  8
+#  9 10 11 12 13 14 15 16 17
+#  ...
+Slots:
+  # --- COSMETICS SECTION ---
+  '10':
+    Type: OpenCosmeticMenu
+    Menu: HATS
+  '11':
+    Type: OpenCosmeticMenu
+    Menu: SUITS
+  '12':
+    Type: OpenCosmeticMenu
+    Menu: PETS
+  '13':
+    Type: OpenCosmeticMenu
+    Menu: GADGETS
+  '14':
+    Type: OpenCosmeticMenu
+    Menu: MOUNTS
+  '15':
+    Type: OpenCosmeticMenu
+    Menu: EMOTES
+  
+  # --- UTILITY SECTION ---
+  '20':
+    Type: OpenChest
+  # Add display properties here (Material, Name, etc.)
+  '21':
+    Type: Keys
+  # Add display properties here
+  '22':
+    Type: ClearCosmetic
+  # Add display properties here
+
+    # --- MISC/PREVIOUS ITEMS ---
+  '0':
+    Type: Command
+    CloseAfterClick: true
+    Command: sudo %player% c:Hello world!
+    item:
+      material: BEDROCK
+      amount: 1
+      name: <aqua>Cool bedrock
+      lore:
+      - <green><bold>Lore line 1
+      - <red>Lore line 2 (and so on)
+      custom-model-data: 50

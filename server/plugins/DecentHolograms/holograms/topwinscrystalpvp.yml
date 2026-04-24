@@ -1,0 +1,40 @@
+location: world:-6.343:71.000:53.456
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lWINS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Wins &dCrystalPvP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_wins_crystalpvpcopy1%: %strikepractice_top_wins_crystalpvpcopy1_value% &7Wins'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_wins_crystalpvpcopy2%: %strikepractice_top_wins_crystalpvpcopy2_value% &7Wins'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_wins_crystalpvpcopy3%: %strikepractice_top_wins_crystalpvpcopy3_value% &7Wins'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_wins_crystalpvpcopy4%: %strikepractice_top_wins_crystalpvpcopy4_value% &7Wins'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_wins_crystalpvpcopy5%: %strikepractice_top_wins_crystalpvpcopy5_value% &7Wins'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_wins_crystalpvpcopy6%: %strikepractice_top_wins_crystalpvpcopy6_value% &7Wins'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_wins_crystalpvpcopy7%: %strikepractice_top_wins_crystalpvpcopy7_value% &7Wins'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_wins_crystalpvpcopy8%: %strikepractice_top_wins_crystalpvpcopy8_value% &7Wins'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_wins_crystalpvpcopy9%: %strikepractice_top_wins_crystalpvpcopy9_value% &7Wins'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_wins_crystalpvpcopy10%: %strikepractice_top_wins_crystalpvpcopy10_value% &7Wins'
+    height: 0.3
+  - content: ' '
+    height: 0.3
+  - content: '&eYour Wins: &7%strikepractice_wins_crystalpvpcopy%'
+    height: 0.3
+  actions: {}

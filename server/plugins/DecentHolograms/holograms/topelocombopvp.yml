@@ -1,0 +1,40 @@
+location: world:-10.500:71.000:78.311
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lDUELS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Elo &bComboPvP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_elo_combopvpcopy1%: %strikepractice_top_elo_combopvpcopy1_value% &7Elo'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_elo_combopvpcopy2%: %strikepractice_top_elo_combopvpcopy2_value% &7Elo'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_elo_combopvpcopy3%: %strikepractice_top_elo_combopvpcopy3_value% &7Elo'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_elo_combopvpcopy4%: %strikepractice_top_elo_combopvpcopy4_value% &7Elo'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_elo_combopvpcopy5%: %strikepractice_top_elo_combopvpcopy5_value% &7Elo'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_elo_combopvpcopy6%: %strikepractice_top_elo_combopvpcopy6_value% &7Elo'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_elo_combopvpcopy7%: %strikepractice_top_elo_combopvpcopy7_value% &7Elo'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_elo_combopvpcopy8%: %strikepractice_top_elo_combopvpcopy8_value% &7Elo'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_elo_combopvpcopy9%: %strikepractice_top_elo_combopvpcopy9_value% &7Elo'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_elo_combopvpcopy10%: %strikepractice_top_elo_combopvpcopy10_value% &7Elo'
+    height: 0.3
+  - content: ' '
+    height: 0.3
+  - content: '&eYour Elo: &7%strikepractice_elo_combopvpcopy%'
+    height: 0.3
+  actions: {}

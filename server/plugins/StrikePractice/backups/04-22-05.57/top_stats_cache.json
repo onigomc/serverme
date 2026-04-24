@@ -1,0 +1,83 @@
+{
+  "kills": {
+    "agelea_": 0.0,
+    "Moasudo": 0.0
+  },
+  "wins": {},
+  "elo_sumobestof3elo": {
+    "agelea_": 1000.0
+  },
+  "elo_comboelo": {
+    "agelea_": 1000.0
+  },
+  "elo_axepvpelo": {
+    "agelea_": 1000.0
+  },
+  "elo_builduhcelo": {
+    "agelea_": 1000.0
+  },
+  "elo_classicpvpcopy": {
+    "agelea_": 0.0,
+    "Moasudo": 0.0
+  },
+  "elo_debuffelo": {
+    "agelea_": 1000.0
+  },
+  "losses": {},
+  "party_vs_party_wins": {
+    "agelea_": 0.0,
+    "Moasudo": 0.0
+  },
+  "brackets": {
+    "agelea_": 0.0,
+    "Moasudo": 0.0
+  },
+  "elo_hcfelo": {
+    "agelea_": 1000.0
+  },
+  "lms": {
+    "agelea_": 0.0,
+    "Moasudo": 0.0
+  },
+  "elo_sumoelo": {
+    "agelea_": 1000.0
+  },
+  "elo_soupelo": {
+    "agelea_": 1000.0
+  },
+  "elo_nodebuffelo": {
+    "agelea_": 1000.0
+  },
+  "global_elo": {
+    "agelea_": 0.0,
+    "Moasudo": 0.0
+  },
+  "elo_nodebuffelopremium": {
+    "agelea_": 1000.0
+  },
+  "elo_gappleelo": {
+    "agelea_": 1000.0
+  },
+  "deaths": {
+    "agelea_": 6.0,
+    "Moasudo": 0.0
+  },
+  "elo_axepvpcopy": {
+    "agelea_": 0.0
+  },
+  "elo_archerpvpcopy": {
+    "agelea_": 0.0
+  },
+  "elo_combopvpcopy": {
+    "agelea_": 0.0
+  },
+  "elo_netpotpvpcopy": {
+    "agelea_": 0.0
+  },
+  "elo_crystalpvpcopy": {
+    "agelea_": 0.0
+  },
+  "elo_macepvpcopy": {
+    "agelea_": 0.0
+  }
+}

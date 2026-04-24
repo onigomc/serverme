@@ -1,0 +1,36 @@
+JumpPads:
+  world, 3, 78, -18:
+    owners:
+    - c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 45.0
+    particle: WITCH
+  world, 2, 78, -18:
+    owners:
+    - c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 45.0
+    particle: WITCH
+  world, 1, 78, -18:
+    owners:
+    - c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 45.0
+    particle: WITCH
+  world, 0, 78, -18:
+    owners:
+    - c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 45.0
+    particle: WITCH
+  world, -1, 78, -18:
+    owners:
+    - c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 45.0
+    particle: WITCH

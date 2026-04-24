@@ -1,0 +1,24 @@
+# --- Minecraft Server Ignore ---
+
+# World data (Jangan pernah di-upload)
+server/world/
+server/world_nether/
+server/world_the_end/
+server/world_*/
+
+# Runtime, logs, dan backups
+server/logs/
+server/cache/
+server/backups/
+server/temp/
+*.log
+*.lock
+*.dat
+
+# File sistem & plugin temporary
+server/plugins/spark/tmp/
+*.tmp
+*.so
+.DS_Store
+
+# --- End of Ignore ---

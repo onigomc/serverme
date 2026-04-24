@@ -1,0 +1,3 @@
+# PremiumAutoLogin Configuration
+# Set this to false if you want to disable auto-login for premium players.
+auto-login-premium: true

@@ -1,0 +1,40 @@
+location: world:3.481:71.000:82.331
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lWINS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Wins &bAxePvP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_wins_axepvpcopy1%: %strikepractice_top_wins_axepvpcopy1_value% &7Wins'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_wins_axepvpcopy2%: %strikepractice_top_wins_axepvpcopy2_value% &7Wins'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_wins_axepvpcopy3%: %strikepractice_top_wins_axepvpcopy3_value% &7Wins'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_wins_axepvpcopy4%: %strikepractice_top_wins_axepvpcopy4_value% &7Wins'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_wins_axepvpcopy5%: %strikepractice_top_wins_axepvpcopy5_value% &7Wins'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_wins_axepvpcopy6%: %strikepractice_top_wins_axepvpcopy6_value% &7Wins'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_wins_axepvpcopy7%: %strikepractice_top_wins_axepvpcopy7_value% &7Wins'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_wins_axepvpcopy8%: %strikepractice_top_wins_axepvpcopy8_value% &7Wins'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_wins_axepvpcopy9%: %strikepractice_top_wins_axepvpcopy9_value% &7Wins'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_wins_axepvpcopy10%: %strikepractice_top_wins_axepvpcopy10_value% &7Wins'
+    height: 0.3
+  - content: ' '
+    height: 0.3
+  - content: '&eYour Wins: &7%strikepractice_wins_axepvpcopy%'
+    height: 0.3
+  actions: {}

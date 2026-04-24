@@ -1,0 +1,40 @@
+location: world:-1.495:71.000:82.381
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lDUELS'
+    height: 0.3
+  - content: '&eMINECYLORIA'
+    height: 0.3
+  - content: '&eLeaderboard Elo &6ArcherPVP'
+    height: 0.3
+  - content: '&7- &a#1 %strikepractice_top_elo_archerpvpcopy1%: %strikepractice_top_elo_archerpvpcopy1_value% &7Elo'
+    height: 0.3
+  - content: '&7- &a#2 %strikepractice_top_elo_archerpvpcopy2%: %strikepractice_top_elo_archerpvpcopy2_value% &7Elo'
+    height: 0.3
+  - content: '&7- &b#3 %strikepractice_top_elo_archerpvpcopy3%: %strikepractice_top_elo_archerpvpcopy3_value% &7Elo'
+    height: 0.3
+  - content: '&7- #4 %strikepractice_top_elo_archerpvpcopy4%: %strikepractice_top_elo_archerpvpcopy4_value% &7Elo'
+    height: 0.3
+  - content: '&7- #5 %strikepractice_top_elo_archerpvpcopy5%: %strikepractice_top_elo_archerpvpcopy5_value% &7Elo'
+    height: 0.3
+  - content: '&7- #6 %strikepractice_top_elo_archerpvpcopy6%: %strikepractice_top_elo_archerpvpcopy6_value% &7Elo'
+    height: 0.3
+  - content: '&7- #7 %strikepractice_top_elo_archerpvpcopy7%: %strikepractice_top_elo_archerpvpcopy7_value% &7Elo'
+    height: 0.3
+  - content: '&7- #8 %strikepractice_top_elo_archerpvpcopy8%: %strikepractice_top_elo_archerpvpcopy8_value% &7Elo'
+    height: 0.3
+  - content: '&7- #9 %strikepractice_top_elo_archerpvpcopy9%: %strikepractice_top_elo_archerpvpcopy9_value% &7Elo'
+    height: 0.3
+  - content: '&7- #10 %strikepractice_top_elo_archerpvpcopy10%: %strikepractice_top_elo_archerpvpcopy10_value% &7Elo'
+    height: 0.3
+  - content: ' '
+    height: 0.3
+  - content: '&eYour Elo: &7%strikepractice_elo_archerpvpcopy%'
+    height: 0.3
+  actions: {}

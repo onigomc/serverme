@@ -1,0 +1,204 @@
+kits:
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Classic PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  health-bar: true
+  no-damage: false
+  inventory:
+  - &id011
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+  - &id012
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: FISHING_ROD
+  - &id013
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+  - &id014
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 5
+  - null
+  - null
+  - null
+  - null
+  - &id015
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: COOKED_BEEF
+    amount: 16
+  - &id016
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ARROW
+    amount: 64
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - &id017
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  - &id018
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  - &id019
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  - &id020
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  name: classicpvp
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  tnt-jumps: false
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Classic PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  elo: true
+  no-damage: false
+  inventory:
+  - *id011
+  - *id012
+  - *id013
+  - *id014
+  - null
+  - null
+  - null
+  - null
+  - *id015
+  - *id016
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - *id017
+  - *id018
+  - *id019
+  - *id020
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  name: classicpvpcopy
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  tnt-jumps: false

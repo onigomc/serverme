@@ -1,0 +1,2798 @@
+kits:
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Classic PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  health-bar: true
+  no-damage: false
+  inventory:
+  - &id375
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+  - &id376
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: FISHING_ROD
+  - &id377
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+  - &id378
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 5
+  - null
+  - null
+  - null
+  - null
+  - &id379
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: COOKED_BEEF
+    amount: 16
+  - &id380
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ARROW
+    amount: 64
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - &id381
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  - &id382
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  - &id383
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  - &id384
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  name: classicpvp
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  tnt-jumps: false
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Classic PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  elo: true
+  no-damage: false
+  inventory:
+  - *id375
+  - *id376
+  - *id377
+  - *id378
+  - null
+  - null
+  - null
+  - null
+  - *id379
+  - *id380
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - *id381
+  - *id382
+  - *id383
+  - *id384
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  name: classicpvpcopy
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  tnt-jumps: false
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Axe PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  health-bar: true
+  no-damage: false
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:sharpness: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 5
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:feather_falling: 4
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  name: axepvp
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:feather_falling: 4
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Axe PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  elo: true
+  no-damage: false
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:sharpness: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 5
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:feather_falling: 4
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  name: axepvpcopy
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:feather_falling: 4
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: IRON_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 2
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+- ==: BattleKit
+  types: PARTY_VS_PARTY, DUEL, PARTY_SPLIT, QUEUE, ANY, PARTY_FFA
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Archer PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  health-bar: true
+  no-damage: false
+  inventory:
+  - &id385
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:infinity: 1
+        minecraft:punch: 1
+        minecraft:unbreaking: 3
+  - null
+  - null
+  - null
+  - &id386
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_BOOTS
+  - null
+  - null
+  - null
+  - &id387
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ARROW
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - &id388
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  - &id389
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  - &id390
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  - &id391
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  only-bow: true
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  name: archerpvp
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  tnt-jumps: false
+- ==: BattleKit
+  types: PARTY_VS_PARTY, DUEL, PARTY_SPLIT, QUEUE, ANY, PARTY_FFA
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Archer PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  elo: true
+  no-damage: false
+  inventory:
+  - *id385
+  - null
+  - null
+  - null
+  - *id386
+  - null
+  - null
+  - null
+  - *id387
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - *id388
+  - *id389
+  - *id390
+  - *id391
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  only-bow: true
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  name: archerpvpcopy
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LEATHER_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: COLORABLE_ARMOR
+      color:
+        ==: Color
+        ALPHA: 255
+        RED: 0
+        BLUE: 255
+        GREEN: 0
+  tnt-jumps: false
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Combo PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+      enchants:
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+  health-bar: true
+  combo: true
+  no-damage: false
+  inventory:
+  - &id392
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Combo PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+      enchants:
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+  - &id393
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 2
+  - &id394
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 16
+  - &id395
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: COOKED_BEEF
+    amount: 32
+  - &id396
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+  - &id397
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+  - &id398
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+  - &id399
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - &id400
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id401
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id402
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id403
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  name: combopvp
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+- ==: BattleKit
+  types: ANY
+  pearl-cooldown: 0
+  best-of: 1
+  no-bestof-rollback: false
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Combo PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+      enchants:
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+  combo: true
+  elo: true
+  no-damage: false
+  inventory:
+  - *id392
+  - *id393
+  - *id394
+  - *id395
+  - *id396
+  - *id397
+  - *id398
+  - *id399
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - *id400
+  - *id401
+  - *id402
+  - *id403
+  - null
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  name: combopvpcopy
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boxing: false
+  block-disappear: 0
+  fireball-jumps: false
+  no-fall-damage: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+- ==: BattleKit
+  pearl-cooldown: 0
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Netpot PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:knockback: 2
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:sweeping_edge: 3
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+  no-damage: false
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Netpo PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:knockback: 2
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:sweeping_edge: 3
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_CARROT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SHIELD
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: &id404 []
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:bane_of_arthropods: 5
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  block-disappear: 0
+  fireball-jumps: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+  no-hunger: true
+  types: QUEUE, ANY
+  editable: true
+  best-of: 1
+  no-bestof-rollback: false
+  health-bar: true
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  build: true
+  name: netpotpvp
+  boxing: false
+  no-fall-damage: false
+- ==: BattleKit
+  pearl-cooldown: 0
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Netpot PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:knockback: 2
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:sweeping_edge: 3
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+  no-damage: false
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Netpo PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:knockback: 2
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:sweeping_edge: 3
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_CARROT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SHIELD
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:bane_of_arthropods: 5
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  block-disappear: 0
+  fireball-jumps: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+  no-hunger: true
+  types: QUEUE, ANY
+  best-of: 1
+  no-bestof-rollback: false
+  elo: true
+  shoot-fireballs: false
+  kill-regen: false
+  merged-editable-kit: netpotpvp
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  build: true
+  name: netpotpvpcopy
+  boxing: false
+  no-fall-damage: false
+- ==: BattleKit
+  pearl-cooldown: 2
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: END_CRYSTAL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Crystal PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":false}]}'
+  extra-rollback-materials: NETHERITE_PICKAXE,SAND,OBSIDIAN,GLOWSTONE,RESPAWN_ANCHOR,BIRCH_PLANKS,NETHERITE_AXE,STONE,END_CRYSTAL
+  no-damage: false
+  chest-access: true
+  inventory:
+  - &id405
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:knockback: 2
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:sweeping_edge: 3
+        minecraft:unbreaking: 3
+  - &id406
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: END_CRYSTAL
+    amount: 64
+  - &id407
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: OBSIDIAN
+    amount: 64
+  - &id408
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: RESPAWN_ANCHOR
+    amount: 64
+  - &id409
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GLOWSTONE
+    amount: 64
+  - &id410
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 64
+  - &id411
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id412
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BOW
+  - &id413
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - &id414
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: END_CRYSTAL
+    amount: 64
+  - &id415
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: END_CRYSTAL
+    amount: 64
+  - &id416
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - &id417
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - &id418
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: RESPAWN_ANCHOR
+    amount: 64
+  - &id419
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: RESPAWN_ANCHOR
+    amount: 64
+  - &id420
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id421
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id422
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id423
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: OBSIDIAN
+    amount: 64
+  - &id424
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: OBSIDIAN
+    amount: 64
+  - &id425
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - &id426
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - &id427
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GLOWSTONE
+    amount: 64
+  - &id428
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GLOWSTONE
+    amount: 64
+  - &id429
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - &id430
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SHIELD
+  - &id431
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id432
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MILK_BUCKET
+  - &id433
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MILK_BUCKET
+  - &id434
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MILK_BUCKET
+  - &id435
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MILK_BUCKET
+  - &id436
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MILK_BUCKET
+  - &id437
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TIPPED_ARROW
+    amount: 5
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:slow_falling
+      custom-effects: *id404
+  - &id438
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_CARROT
+    amount: 64
+  - &id439
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:efficiency: 5
+        minecraft:mending: 1
+        minecraft:silk_touch: 1
+        minecraft:unbreaking: 3
+  - &id440
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:efficiency: 5
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+  - &id441
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id442
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id443
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:blast_protection: 4
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  - &id444
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id445
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  block-disappear: 0
+  fireball-jumps: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+  no-hunger: true
+  types: QUEUE, ANY
+  editable: true
+  best-of: 1
+  no-bestof-rollback: false
+  health-bar: true
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:blast_protection: 4
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  build: true
+  name: crystalpvp
+  boxing: false
+  no-fall-damage: false
+- ==: BattleKit
+  pearl-cooldown: 2
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: END_CRYSTAL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Crystal PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":false}]}'
+  no-damage: false
+  chest-access: true
+  inventory:
+  - *id405
+  - *id406
+  - *id407
+  - *id408
+  - *id409
+  - *id410
+  - *id411
+  - *id412
+  - *id413
+  - *id414
+  - *id415
+  - *id416
+  - *id417
+  - *id418
+  - *id419
+  - *id420
+  - *id421
+  - *id422
+  - *id423
+  - *id424
+  - *id425
+  - *id426
+  - *id427
+  - *id428
+  - *id429
+  - *id430
+  - *id431
+  - *id432
+  - *id433
+  - *id434
+  - *id435
+  - *id436
+  - *id437
+  - *id438
+  - *id439
+  - *id440
+  - *id441
+  - *id442
+  - *id443
+  - *id444
+  - *id445
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  block-disappear: 0
+  fireball-jumps: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+  no-hunger: true
+  types: QUEUE, ANY
+  best-of: 1
+  no-bestof-rollback: false
+  elo: true
+  shoot-fireballs: false
+  kill-regen: false
+  merged-editable-kit: crystalpvp
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:blast_protection: 4
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  build: true
+  name: crystalpvpcopy
+  boxing: false
+  no-fall-damage: false
+- ==: BattleKit
+  pearl-cooldown: 3
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MACE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Mace PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+  no-damage: false
+  inventory:
+  - &id446
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Diamond Sword","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:knockback: 2
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:sweeping_edge: 3
+        minecraft:unbreaking: 3
+  - &id447
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MACE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:density: 5
+        minecraft:fire_aspect: 2
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+        minecraft:wind_burst: 2
+  - &id448
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:mending: 1
+        minecraft:sharpness: 5
+        minecraft:unbreaking: 3
+  - &id449
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_CARROT
+    amount: 64
+  - &id450
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: GOLDEN_APPLE
+    amount: 64
+  - &id451
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - &id452
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ELYTRA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  - &id453
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: FIREWORK_ROCKET
+    amount: 32
+  - &id454
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WIND_CHARGE
+    amount: 64
+  - &id455
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id456
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id457
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id458
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id459
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id460
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - &id461
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - &id462
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - &id463
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - &id464
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id465
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id466
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ENDER_PEARL
+    amount: 16
+  - &id467
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id468
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id469
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id470
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SHIELD
+  - &id471
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WIND_CHARGE
+    amount: 64
+  - &id472
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strength
+      custom-effects: *id404
+  - &id473
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  - &id474
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - &id475
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - &id476
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:bane_of_arthropods: 5
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  - &id477
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id478
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+      custom-effects: *id404
+  - &id479
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MACE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:breach: 4
+        minecraft:fire_aspect: 2
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+        minecraft:wind_burst: 2
+  - &id480
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WIND_CHARGE
+    amount: 64
+  - &id481
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:swiftness
+      custom-effects: *id404
+  - &id482
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id483
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id484
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id485
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  - &id486
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: TOTEM_OF_UNDYING
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  block-disappear: 0
+  fireball-jumps: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+  no-hunger: true
+  types: QUEUE, ANY
+  editable: true
+  best-of: 1
+  no-bestof-rollback: false
+  health-bar: true
+  shoot-fireballs: false
+  kill-regen: false
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  build: true
+  name: macepvp
+  boxing: false
+  no-fall-damage: false
+- ==: BattleKit
+  pearl-cooldown: 3
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: MACE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Mace PVP","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false}]}'
+  no-damage: false
+  inventory:
+  - *id446
+  - *id447
+  - *id448
+  - *id449
+  - *id450
+  - *id451
+  - *id452
+  - *id453
+  - *id454
+  - *id455
+  - *id456
+  - *id457
+  - *id458
+  - *id459
+  - *id460
+  - *id461
+  - *id462
+  - *id463
+  - *id464
+  - *id465
+  - *id466
+  - *id467
+  - *id468
+  - *id469
+  - *id470
+  - *id471
+  - *id472
+  - *id473
+  - *id474
+  - *id475
+  - *id476
+  - *id477
+  - *id478
+  - *id479
+  - *id480
+  - *id481
+  - *id482
+  - *id483
+  - *id484
+  - *id485
+  - *id486
+  helmet:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_HELMET
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  boots:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_BOOTS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  block-disappear: 0
+  fireball-jumps: false
+  leggings:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  tnt-jumps: false
+  no-hunger: true
+  types: QUEUE, ANY
+  best-of: 1
+  no-bestof-rollback: false
+  elo: true
+  shoot-fireballs: false
+  kill-regen: false
+  merged-editable-kit: macepvp
+  no-death-countdown: false
+  chestplate:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHERITE_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:mending: 1
+        minecraft:protection: 4
+        minecraft:unbreaking: 3
+  auto-tnt: false
+  build: true
+  name: macepvpcopy
+  boxing: false
+  no-fall-damage: false

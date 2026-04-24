@@ -1,0 +1,32 @@
+# Broadcast Skript
+# Permission: broadcast.message
+# Bypass Permission: broadcast.bypass.cooldown
+# Cooldown: 60 seconds
+
+command /broadcast [<text>]:
+    permission: broadcast.message
+    permission message: &e&lBROADCAST &c/ &7You do not have permission to use this command.
+    trigger:
+        # Cek jika argumen kosong
+        if arg-1 is not set:
+            send "&e&lBROADCAST &c/ &7Usage: /broadcast <message>" to player
+            stop
+
+        # Cek cooldown jika tidak memiliki permission bypass
+        if player does not have permission "broadcast.bypass.cooldown":
+            set {_cooldown} to 60 seconds
+            if {last_broadcast::%uuid of player%} is set:
+                set {_diff} to difference between now and {last_broadcast::%uuid of player%}
+                if {_diff} < {_cooldown}:
+                    set {_wait} to difference between {_cooldown} and {_diff}
+                    send "&e&lBROADCAST &c/ &7Please wait &f%{_wait}% &7before broadcasting again." to player
+                    stop
+
+        # Broadcast pesan ke seluruh server
+        broadcast "&e&lBROADCAST &c/ &7%player% &f: %colored arg-1%"
+        
+        # Play sound to all players
+        play sound "entity.experience_orb.pickup" with volume 1 and pitch 1 to all players
+
+        # Set waktu terakhir broadcast
+        set {last_broadcast::%uuid of player%} to now

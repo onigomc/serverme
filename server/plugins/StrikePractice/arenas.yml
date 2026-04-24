@@ -1,0 +1,238 @@
+arenas:
+- ==: Arena
+  loc2:
+    ==: Location
+    world: Arenas
+    x: 594.6660096036555
+    y: 23.30989431078486
+    z: 627.3687716783916
+    pitch: -1.6496996
+    yaw: -176.5464
+  corner1:
+    ==: Location
+    world: Arenas
+    x: 631.9767532686949
+    y: 83.29613879949518
+    z: 561.7781817150831
+    pitch: 49.50031
+    yaw: 42.453552
+  corner2:
+    ==: Location
+    world: Arenas
+    x: 558.6771292290846
+    y: 0.4325997697746139
+    z: 637.6892695211255
+    pitch: -12.899694
+    yaw: -135.14662
+  loc1:
+    ==: Location
+    world: Arenas
+    x: 598.6038655848271
+    y: 23.30989431078486
+    z: 573.5766441169959
+    pitch: 6.750301
+    yaw: -0.29649085
+  display-name: §ecrystalpvp
+  build: true
+  center:
+    ==: Location
+    world: Arenas
+    x: 594.8193491653459
+    y: 22.192379533042537
+    z: 600.7608367165462
+    pitch: 0.60030067
+    yaw: -176.6964
+  name: crystalpvp
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WHITE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["crystalpvp"]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  kits:
+  - crystalpvp
+  - crystalpvp
+  - crystalpvpcopy
+  - crystalpvpcopy
+- ==: Arena
+  loc2:
+    ==: Location
+    world: Arenas
+    x: -404.8458163219904
+    y: 24.506957064169477
+    z: 628.5377827069225
+    pitch: 7.350141
+    yaw: -179.25046
+  corner1:
+    ==: Location
+    world: Arenas
+    x: -361.3436980258288
+    y: 81.8680138319026
+    z: 560.2901493260847
+    pitch: 25.50013
+    yaw: 46.9494
+  corner2:
+    ==: Location
+    world: Arenas
+    x: -443.2505465666604
+    y: 15.140342213608175
+    z: 642.5250535693972
+    pitch: -0.89982986
+    yaw: -142.65079
+  loc1:
+    ==: Location
+    world: Arenas
+    x: -404.5810518460759
+    y: 24.506957064169477
+    z: 573.6463330231076
+    pitch: 12.000129
+    yaw: -0.6002197
+  display-name: §emacepvp
+  build: true
+  center:
+    ==: Location
+    world: Arenas
+    x: -404.8117149732745
+    y: 23.763189375795292
+    z: 599.7224544926073
+    pitch: 7.350141
+    yaw: -179.25046
+  name: macepvp
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WHITE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["macepvp"]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  kits:
+  - macepvp
+  - macepvp
+  - macepvpcopy
+- ==: Arena
+  loc2:
+    ==: Location
+    world: Arenas
+    x: 147.43408850192358
+    y: 29.000940859791417
+    z: 111.7989095667356
+    pitch: 7.0502553
+    yaw: 0.598053
+  corner1:
+    ==: Location
+    world: Arenas
+    x: 253.64937939449476
+    y: 87.14452836060548
+    z: 241.67635833534865
+    pitch: 36.900227
+    yaw: 138.4492
+  corner2:
+    ==: Location
+    world: Arenas
+    x: 44.29790945713302
+    y: 19.273012487247282
+    z: 29.87778807165578
+    pitch: -12.899792
+    yaw: -40.350677
+  loc1:
+    ==: Location
+    world: Arenas
+    x: 145.65081397234337
+    y: 29.000940859791417
+    z: 166.81436090042314
+    pitch: 17.550262
+    yaw: -177.75189
+  display-name: §enetpot
+  build: true
+  center:
+    ==: Location
+    world: Arenas
+    x: 145.26916772951944
+    y: 25.653267404256336
+    z: 139.13383173542687
+    pitch: 5.5502553
+    yaw: -87.30167
+  name: netpot
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WHITE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":["netpot"]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  kits:
+  - netpotpvp
+  - netpotpvp
+  - netpotpvpcopy
+- ==: Arena
+  loc2:
+    ==: Location
+    world: Arenas
+    x: -110.09787516851942
+    y: 9.74285006561759
+    z: -152.64355482507548
+    pitch: 9.74991
+    yaw: 1.2006183
+  corner1:
+    ==: Location
+    world: Arenas
+    x: -48.82966564718502
+    y: 43.60485961316348
+    z: -196.4562154228227
+    pitch: 30.89991
+    yaw: 50.85028
+  corner2:
+    ==: Location
+    world: Arenas
+    x: -163.35983755594899
+    y: -0.8885876821189375
+    z: -44.414149288920804
+    pitch: -25.50008
+    yaw: -140.09921
+  loc1:
+    ==: Location
+    world: Arenas
+    x: -110.0674923225104
+    y: 9.74285006561759
+    z: -83.49332622588632
+    pitch: 20.99987
+    yaw: -179.39938
+  display-name: §aGoblinStadions
+  center:
+    ==: Location
+    world: Arenas
+    x: -109.72429222949445
+    y: 7.0
+    z: -118.07575915126819
+    pitch: 11.099917
+    yaw: 178.95058
+  name: classic
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LIME_CONCRETE_POWDER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"GoblinStadions","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  kits:
+  - classicpvp
+  - classicpvpcopy
+  - axepvp
+  - axepvpcopy
+  - archerpvp
+  - archerpvpcopy
+  - combopvpcopy
+  - combopvp

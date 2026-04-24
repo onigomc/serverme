@@ -1,0 +1,90 @@
+Common placeholders:
+
+<players> ➡ Players online
+<next_event_name> ➡ Name of next automatic event
+<next_event_time> ➡ When next automatic event will start
+<in_fight> ➡ Players fighting
+<in_queue> ➡ Players in queue
+<in_ranked_queue> ➡ Players in ranked queue
+<in_unranked_queue> ➡ Players in unranked queue
+<online_staff> ➡ Staff online
+<tps> ➡ Current ticks per second
+<time> ➡ Current server time
+
+Per player (or event) placeholders:
+
+<ping> ➡ Player’s current ping
+<kills> ➡ Player’s kills
+<deaths> ➡ Player’s deaths
+<premiummatches> ➡ Premium matches left
+<brackets_wins> ➡ Player’s brackets event wins
+<lms_wins> ➡ Player’s last man standing event wins
+<party_vs_party_wins> ➡ Player’s Party vs Party wins
+<player> ➡ Player’s name
+<custom_name> ➡ Player’s custom name
+<display_name> ➡ Player’s display name
+<world> ➡ Player’s current world
+<global_elo> ➡ Player’s current global elo
+<elo_rank> ➡ Player's elo rank
+<elo_kit> ➡ Player’s elo of the kit (for example <elo_rankedbuilduhc>)
+<party_members> ➡ Number of members in the player’s party
+<party_owner> ➡ Owner of the player’s party or “None” if not found
+<enderpearl_cooldown> ➡ Player’s current enderpearl cooldown or “--” if the player is no longer on cooldown
+<is_enderpearl_cooldown> ➡ true if the player is on cooldown, otherwise false
+<arena> ➡ Player’s current arena or “None” if the player is not fighting
+<kit> ➡ Player’s current kit or “None” if the player is not fighting
+<raw_arena> ➡ Raw name of the player’s arena (not display name)
+<raw_kit> ➡ Raw name of the player’s kit (not icon name)
+<ranked> ➡ “true” if the player’s current queue/fight is ranked, otherwise “false”
+<is_cooldown_(tag)> ➡ ”true” if the player is on cooldown. Tag can be ”sumo” or “brackets” for example.
+<cooldown _(tag)> ➡ Duration left of the cooldown. Tag can be ”sumo” or “brackets” for example.
+<duration> ➡ Duration of the player’s current fight or brackets 1v1
+<total_duration> ➡ Total duration of the player’s current event or “--:--” if the event hasn’t started
+<opponent> ➡ Player’s 1v1 opponent.
+<opponent_ping> ➡ Opponent's ping
+<opponent_elo>➡ Opponent's elo
+<cps> ➡ Clicks per second
+<opponent_cps> ➡ Opponent’s clicks per second
+<total_rounds> ➡ Total rounds of the fight
+<round> - current round ➡ Current round
+<own_wins> ➡ Rounds won
+<opponent_wins> ➡ Opponent’s rounds won
+<is_bestof> ➡ true/false whether the match is best of x rounds
+<build> ➡ ”true” if the kit is build
+<is_ffa> ➡ true if the player is in a ffa arena, otherwise false
+<is_party> ➡ true if the player is in a party, otherwise false
+<ended> ➡ true if the current fight has ended, otherwise false
+<ffa_players> ➡ Number of players in the ffa arena
+<ffa_fight_total> ➡ Players in FFA fights (all arenas)
+<ffa_rollback> ➡ Time till next ffa arena rollback
+<sumo/juggernaut/koth/lms/brackets_started> ➡ Event has started , true or false
+<enemy_team_members> ➡ Number of the player’s enemy team members in Party Vs Bots, Party Vs Party or Party Split
+<own_team_members> ➡ Number of the player’s own team members in Party Vs Bots or Party Split
+<enemy_team_left> ➡ Number of alive members in the player’s enemy team in Party Vs Bots, Party FFA, Party Split or Party vs Party
+<own_team_left> ➡ Number of alive members in the player’s own team in Party Vs Bots, Party FFA, Party Split or Party Vs Party
+<search_range1> ➡ Player’s current queue search starting range or “➡” if it’s an unranked kit
+<search_range1> ➡ Player’s current queue search end range or “-” if it’s an unranked kit
+<queuetype> ➡ "Ranked" or "Unranked" while in queue.
+<wait_time> ➡ Time the player has waited in queue
+<current_fight_player1> ➡ Player in the current brackets or sumo, or “--” if the event hasn’t started yet
+<current_fight_player2> ➡ The other player in the current brackets or sumo, or “--”...
+<player1_ping> and <player2_ping> ➡ The brackets or sumo players' pings.
+<player1_cps> and <player2_cps> ➡ The brackets or sumo players' clicks per second.
+<players_left> ➡ Players left in the tournament
+<total_players> ➡ Total players in the tournament
+<estimated_time_left> ➡ Estimated duration of the tournament
+<alive> ➡ Players alive in brackets or last man standing event
+<timer> ➡ KOTH current capping time
+<capper> ➡ The capper in KOTH event
+<capper_team> ➡ The capping team in KOTH event
+<juggernaut> ➡ The juggernaut in Juggernaut event
+<limits_update> ➡ When match limits will update again (HH:mm)
+<rankeds_left> ➡ Number of ranked matches left
+<elo_rank> ➡ Player's elo rank (if enabled)
+<unrankeds_left> ➡ Number of unranked matches left
+<is_boxing> ➡ Use [display=<is_boxing>] to display in boxing only
+<hits> ➡ How many times you have hit someone
+<hits_opponent> ➡ How many times opponent has hit
+The following placeholders require SQL database, legacy-fight-format: false and save-all-fights: true
+<wins>, <wins_kitname> ➡ Number of wins
+<losses>, <losses_kitname> ➡ Number of losses

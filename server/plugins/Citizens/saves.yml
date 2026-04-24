@@ -1,0 +1,237 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 5
+npc:
+  '0':
+    metadata:
+      cached-skin-uuid: f7c94d41-12f5-4d30-81b9-96f06d500848
+      cached-skin-uuid-name: nvby
+      nameplate-visible: 'false'
+    name: ranked
+    uuid: d544e5d1-b048-4afb-8c8f-7dee4b91809c
+    traits:
+      location:
+        bodyYaw: 178.05115
+        world: world
+        x: 1.4558
+        y: 66.0
+        z: 40.3102
+        yaw: 178.0511
+        pitch: 3.45
+      skintrait:
+        signature: S7PRg8rVIUj1MvASI5Ig7yma6S9ghrNiAPxPVqj3R+lUUP8EKPuXTmjMkozAOGqdK6se4fqoVjn1aso2hi4lWSYhcDheQgJKpVDax+/FrFMJB7U+d+2io8qlZM9gXGshKtnEZ06W3zSnM1D/frxxk6GdRgig82kbVGkYQ0VTPcrK5VbhN9rNHPDyTdvF6Spv1QT1kJ5P12TcMJQ4GTTmwo9h2lRUCWLdpYZrUn2ep95GmMJP8RBlfXLmjEqAIZvLBCZ8m50ZcAXDkjTMghjw+t42Nt2250fzaVe43XIeJD1DDiWYUSOlZPxGeBDUAIjHmh8mFNhYNsLsogl0iCGwoiKAIEHyNubLQONiG27RxwanCx98yutbq2vaQ1RnvS+2qMIZV0n0Xub8dR5buNVFEn9pB4MVoE/syJqnzHwoZPmnRXsCFu74szfGNF+Lpdlap8LIkS6Hq7NjvLYb4UoQbv0UcsygcJMwEmYCwVEDeAuh3dlTUTcuHOqgkoNpr7dBuxZ1NSc1tIVdHSeUF3RFcm2XPvnFncV3/x5k4dKNmpn2xabPRFe+P07uKCTMkd72b1puvZXkUM5nHW4WBlUmBxTTCNse/dkrCcv9mZkLRjJpPRN+uajBRxEfsq1TpWWYcalDjTc+t517F5TjA6l6do8GMlN8fcZQXCB1bH24hNI=
+        skinName: nvby
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3Njc5OTgxNDM3OCwKICAicHJvZmlsZUlkIiA6ICJmN2M5NGQ0MTEyZjU0ZDMwODFiOTk2ZjA2ZDUwMDg0OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJudmJ5IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y0MzdhMmNlZmRhMDU0MmFlZTI2Y2U5NzBhOTMzMTVjOGM0MWZiZTYwZDM0NWEyNmU0YTczNjg5ZDcyZTJhNzciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+      spawned: true
+      type: PLAYER
+      owner:
+        uuid: c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+      hologramtrait:
+        lines:
+          '0':
+            text: '&fright click to duels'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&fmode: &3Ranked'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '2':
+            text: '&e&lDUELS 1VS1'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      commandtrait:
+        commands:
+          '0':
+            command: ranked
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+    traitnames: type,location,commandtrait,skintrait,inventory,owner,scoreboardtrait,spawned,hologramtrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '1':
+    metadata:
+      cached-skin-uuid: f7b96a04-0f9e-480f-9dec-38cee454c311
+      cached-skin-uuid-name: gorby
+      nameplate-visible: 'false'
+    name: unranked
+    uuid: 71f692ad-940b-49e6-b79f-5c9352b5df9d
+    traits:
+      location:
+        bodyYaw: -178.94952
+        world: world
+        x: 5.4572
+        y: 66.0
+        z: 40.4288
+        yaw: -178.9495
+        pitch: 2.0999
+      skintrait:
+        signature: m+ceLdvs9SlOyyJKoBFei6sUirB2+ZBL4p0xXM2oBKlZExASrQIBhRG61HBmFf9USBtZJ6MhQ5cNF5W670HTveCMig8vkIymnlkqNvd87uYJAnS27bHL8kYeOoImxrjpjwA9OwwJOGFHJxo0XumiwX3luqc9KvitSkfMPWUlBR1F2EQBpQPgCwt4bcBrR3YUgdX/fkA7UcXjjiERMN6g3TXFkooTphTolHd6g+BacU5cJ+yo/8HMjiTPOMGoUmbgQ6xlAGNTaFkYjDThgV61ebtnHdnGqtT4BPWxyV+PJ0yw79yLFbxqbzZxokI2clUJ2P3n5mdKV88QaE9tliebbt6KgSgQaI8HhEoo3sxE536FCa/ItSIFXgiM+wpy5N7+L+cFJJNBxp9XWv+XYhdyn2GoPwrEdJvtLlxfZES2ed9ztXSfH8UMb8oU+QyBU7FzbAsrsu/JJ34CHqJp4PnWBlr5K0hsfkt4gMYh9wXnINBhiqQUs26hYDUBfvN4GXmg0svQtQ0pShE3Ed8rV/DSzPed0M0MG3WWlYH44YxXm65+QXaJaCE6pbXuLm6XurtUUH4b7InKvQQf/FSnue0QmvyK8Qb1wy7+ZKsLCgEC7k5fmLNX9CY6YK1RBaF3DasqUe48PcyAL9Rd6oDDKbebDGbdrzbBpISKiqgfTNM2KYo=
+        skinName: gorby
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3Njc5OTkwMTM5MCwKICAicHJvZmlsZUlkIiA6ICJmN2I5NmEwNDBmOWU0ODBmOWRlYzM4Y2VlNDU0YzMxMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb3JieSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yOWZjOTg4ZWM0ZGE0NzA3NzM0NTZiYjhjOTg4OGQ5N2I5NDkxZGM1ODc5NDg4ZDY1OThiN2MxMDA4M2NlYzRmIgogICAgfQogIH0KfQ==
+      spawned: true
+      type: PLAYER
+      owner:
+        uuid: c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+      hologramtrait:
+        lines:
+          '0':
+            text: '&fright click to duels'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&fmode: &7unranked'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '2':
+            text: '&e&lDUELS 1VS1'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      commandtrait:
+        commands:
+          '0':
+            command: queue
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+    traitnames: type,location,commandtrait,skintrait,inventory,owner,scoreboardtrait,spawned,hologramtrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '4':
+    metadata:
+      cached-skin-uuid: a66f0a5e-3ca0-49cb-b50e-d108a0f0aad6
+      cached-skin-uuid-name: statistik
+      nameplate-visible: 'false'
+    name: statistik
+    uuid: 8b9d7487-933b-4b81-a59f-bf953dac4bb4
+    traits:
+      hologramtrait:
+        lines:
+          '0':
+            text: right click to statistics
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&e&lSTATISTICS'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      commandtrait:
+        commands:
+          '0':
+            command: statistics
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      skintrait:
+        signature: imkFli8ZDSfw7uV5GRHnySsHQIicQ3ot4iPhi+PsnHes0QbWGhtb26XUpJJ41z9l/EHazUgKkv45IqWPCbuj7pX+awpKvnj0VORJyD3MlU9XSyC9g6hIX58H9vrui8GIEGAA9X1QyhzpCsjDPSULdpLatJTIQcdFQsIxgqODV270Up0OV53tJfpr12AucF9Qy4GpN9JCPFVxmkm2Az5GcyAN+wpUgN05gIdm0SMzh2cHSwcWJzYG3i0OAgPZuwm84MKOc0iwRDvL5kfTNa3P4rj7DjDqF8MHd2S3E9p/nCd/DjH535lCoVVSuBm/Lk+BogAsM+Ranx1BBbAwN0+MqwOrx4Jwixy+ZTCzynBH6CUZU0GEtsasqtIomcBB0oQRMulneFqubQt2c+UIfI0Mr2dPX/8EOVGIlBOoASyb5Os+kr6NTxB7n2lBm4jUzO6MeRrZNFBdqw4AXZKFOnwNRYu29eamuY8q47DlN1maYcgu0OyiZxZbLENrtbM2a+Ic6LU0moJHfM5cnHHFLc+9OTN4ETkWR9FvFznsRjpMTqeYqaRPSWKG47ToUV8RqMqxVML/EiHe1G95h0GJdjrvhrRPRZJ4P3WnLbB4VRz8/5ZPYsEGLWbgMGWeKgex0jWCLNl2RAJDcXQy/xJb6UgpYOA4vkVqwlER3JJgP+K5C1A=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3NjkwMTk2MTc5NiwKICAicHJvZmlsZUlkIiA6ICJhNjZmMGE1ZTNjYTA0OWNiYjUwZWQxMDhhMGYwYWFkNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdGF0aXN0aWsiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY5NTQyNzYwMmVjNTg0ODU0MDg1MGIzOTMxNmY4MTA0MGVjY2MwMzk0NTk5Mjk3NjNkZmMxOWViNDUxM2E1MiIKICAgIH0KICB9Cn0=
+      type: PLAYER
+      location:
+        bodyYaw: -88.64977
+        world: world
+        x: -15.2825
+        y: 67.0
+        z: 13.4852
+        yaw: -88.6498
+        pitch: 7.1998
+      spawned: true
+      owner:
+        uuid: 13ddd106-1363-3758-bc3e-b12c057a040c
+    traitnames: type,location,commandtrait,skintrait,inventory,owner,scoreboardtrait,spawned,hologramtrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '5':
+    metadata:
+      cached-skin-uuid: b0c93a66-ef16-401b-9d59-3213dbdd06a1
+      cached-skin-uuid-name: botpvp
+      nameplate-visible: 'false'
+    name: botpvp
+    uuid: c913238f-7e93-44de-8cfe-8fe8d4dffcc4
+    traits:
+      type: PLAYER
+      location:
+        bodyYaw: -179.5498
+        world: world
+        x: -2.5211
+        y: 66.0
+        z: 40.3678
+        yaw: -179.5498
+        pitch: 1.3498
+      commandtrait:
+        commands:
+          '0':
+            command: botduel
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      skintrait:
+        signature: W1TDofLTqn+o0bDd2e8Ylq7ApVDOAl2mG+9G9IHhA977qPlH4YzRIl70woe+nq/XSPIwdT7/QXsBgVVpEjT0MNmXuppFHiPIleumdW/Qzeb0qvVvNpEt1wewy2BF9DtLAppVPs8Evur552U4s87h0AS/NIy4LCuiaZcZPz61X5qITQt52OiM7PJa53BG+8aGtQfPsW6hJtnH+YBRhojpr1gL71xhl2+t+ZTBgGXY6Dp8WSjWodKC72vhHp0YSm5pblWu5DBZzvoa0efWQKY4rQQ9T/SMrtYJ1lVo+Y89V2D1E7yr9d/a/c+4DqRrH2K09ATFOzxGB3qgSyFtIrtCbSMS2As0k9uSain+esRO2hdadGhx7G3rQtiOmGJF62VtZ3RAun5TnIhJCwl6ec3x0Xu3zRkoqgtshg6UtwlOpfNPJX2cYmuyBLm/THZT6nE4aplikXj6fhtktYdmAzHxEEnCUUiGSTtNgqSMtonwBZkOAvcVy8Us+Ou9d7B1ar2zE2+TPgpqaCM80XaETimGMrP4VqEhZzf7zx63GXFkV4MAh/aHn/wZH1VpDzDyH/dDR+RezOtSVAcps5Dbtr8+ZnGrJjgPrsSYd+wL8miUT5GfwLtx7GlBJlp9I51iGTMtmjwIX4cgnt6Kr5hpStP2uHtgj+XChmevP383sc26PKo=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3Njk5MDA5NDc3NSwKICAicHJvZmlsZUlkIiA6ICJiMGM5M2E2NmVmMTY0MDFiOWQ1OTMyMTNkYmRkMDZhMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJCb3RQdlAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDkxOTljOTk5NzU5YjgwOWYxZTRjMjc2OTIwNmMyOTA1MjYzNjBhYjA4ODM2ZWM3MjgxNWY4ZWVmNjgzZmI3ZiIKICAgIH0KICB9Cn0=
+      owner:
+        uuid: c04c9c1b-2472-3e47-a8e7-156b1e7e150d
+      spawned: true
+      hologramtrait:
+        lines:
+          '0':
+            text: '&fright click to duels'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&fmode: &bbotpvp'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '2':
+            text: '&e&lDUELS 1VS1'
+            margin:
+              top: 0.0
+              bottom: 0.0
+    traitnames: type,location,commandtrait,skintrait,inventory,owner,scoreboardtrait,spawned,hologramtrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false

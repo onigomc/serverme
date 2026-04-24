@@ -1,0 +1,47 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.119.248.79
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1776900645053
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1776904606194
+  login: 1776902641514
+money: '0'
+last-account-name: onigomc
+lastlocation:
+  world: 6dd41c52-0c4d-4659-ba48-dd5f7d0d0a9b
+  world-name: kitsroom
+  x: 0.5
+  y: 73.37342941900563
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: e4ffb02b-7620-4695-af0d-ead2244aed4e
+  world-name: world
+  x: 0.5580122207674554
+  y: 67.0
+  z: 5.707471270264415
+  yaw: 179.72467041015625
+  pitch: 6.4228997230529785
+homes:
+  arena:
+    world: c3e8d684-249f-43bc-ba07-a7c729beb946
+    world-name: Arenas
+    x: -581.3843741332554
+    y: 57.11625622461698
+    z: -369.3261602737152
+    yaw: -135.16259765625
+    pitch: 37.95024871826172

@@ -1,0 +1,260 @@
+# ---------------------------------------------------------------- #
+#                  rlTrails - Configuration File                   #
+#                 Developed by Redstone Labs                       #
+# ---------------------------------------------------------------- #
+
+# How often (in ticks) to spawn trail particles. 20 ticks = 1 second.
+# A lower value like '2' is better for smooth animations on advanced trails.
+task-update-period: 2
+
+# --- Data Storage Settings ---
+# This feature saves a player's trail when they log out and reloads it when they join.
+data-storage:
+  enabled: true
+
+
+# ---------------------------------------------------------------- #
+#                      GUI Settings                                #
+# ---------------------------------------------------------------- #
+gui:
+  # The title of the GUI. Placeholders: {page}, {pages}
+  title: "&b&lSelect Your Trail &8- &7Page {page}/{pages}"
+
+  # The size of the GUI. Must be 54 for the pagination to work correctly.
+  size: 54
+
+  # Special items that appear in the GUI.
+  items:
+    disable-trail:
+      slot: 49 # Bottom-middle
+      material: BARRIER
+      display-name: "&c&lDisable Trail"
+      lore:
+        - "&7Click to remove your"
+        - "&7current active trail."
+    locked-trail:
+      material: GRAY_DYE
+      display-name: "&c&lLocked Trail"
+      lore:
+        - "&7You do not have permission"
+        - "&7to use this trail."
+        - ""
+        - "&cRequired Permission:"
+        - "&c{permission}"
+    # --- Page Navigation Buttons ---
+    previous-page:
+      slot: 45 # Bottom-left corner
+      material: ARROW
+      display-name: "&e&l<< Previous Page"
+      lore:
+        - "&7Go to page {page}."
+    next-page:
+      slot: 53 # Bottom-right corner
+      material: ARROW
+      display-name: "&e&lNext Page >>"
+      lore:
+        - "&7Go to page {page}."
+
+  # --- Admin GUI Settings ---
+  admin-gui:
+    player-list-title: "&c&lAdmin &8- &7Select Player &8- &7Page {page}/{pages}"
+    trail-selector-title: "&c&lAdmin &8- &7Set Trail for {player}"
+
+# ---------------------------------------------------------------- #
+#                      Trail Definitions                           #
+# ---------------------------------------------------------------- #
+# Trail Types:
+#   TRAIL, FOOTPRINT, CIRCLE, HELIX, VORTEX, WINGS, SPHERE, WAVE
+#
+# 'options' section for advanced trails:
+#   radius/width: The size of the effect.
+#   speed: How fast the effect animates.
+#   strands: For Helix/Vortex, how many particle streams to show.
+#   density: How many particles to spawn. Higher is more dense.
+
+trails:
+  # --- PAGE 1: Classic & Common Trails ---
+  flame: { display-name: "&6&lFlame Trail", type: TRAIL, particle: FLAME, permission: "rltrails.trail.flame", gui-item: { material: BLAZE_POWDER, lore: ["&7A trail of fire and fury!", "", "{status}"] } }
+  hearts: { display-name: "&d&lLove Trail", type: TRAIL, particle: HEART, permission: "rltrails.trail.hearts", gui-item: { material: POPPY, lore: ["&7Spread the love wherever you go.", "", "{status}"] } }
+  music: { display-name: "&e&lMusical Trail", type: TRAIL, particle: NOTE, permission: "rltrails.trail.music", gui-item: { material: NOTE_BLOCK, lore: ["&7Walk with a melody.", "", "{status}"] } }
+  ender: { display-name: "&5&lEnder Trail", type: TRAIL, particle: PORTAL, permission: "rltrails.trail.ender", gui-item: { material: ENDER_PEARL, lore: ["&7Travel through dimensions.", "", "{status}"] } }
+  cloud: { display-name: "&f&lCloud Walker", type: TRAIL, particle: CLOUD, permission: "rltrails.trail.cloud", gui-item: { material: WHITE_WOOL, lore: ["&7Walk on fluffy clouds.", "", "{status}"] } }
+  stone_footprint: { display-name: "&7&lStone Footprints", type: FOOTPRINT, particle: BLOCK_CRACK, data: { block-material: STONE }, permission: "rltrails.trail.stone_footprint", gui-item: { material: STONE_PRESSURE_PLATE, lore: ["&7Leave stone marks where you walk.", "", "{status}"] } }
+  lava_footprint: { display-name: "&c&lLava Footprints", type: FOOTPRINT, particle: FALLING_LAVA, permission: "rltrails.trail.lava_footprint", gui-item: { material: LAVA_BUCKET, lore: ["&7Leave sizzling lava drips.", "", "{status}"] } }
+  rgb_trail: { display-name: "&cR&6G&eB &bTrail", type: TRAIL, particle: { name: REDSTONE, data: { color: "RGB", size: 1.1 } }, permission: "rltrails.trail.rgb", gui-item: { material: RED_WOOL, lore: ["&7A vibrant, color-changing trail.", "", "{status}"] } }
+  blue_magic: { display-name: "&9&lBlue Magic", type: TRAIL, particle: { name: REDSTONE, data: { color: "#0055FF", size: 1.0 } }, permission: "rltrails.trail.blue_magic", gui-item: { material: LAPIS_LAZULI, lore: ["&7A trail of pure blue energy.", "", "{status}"] } }
+
+  # --- PAGE 2: Advanced Follower Trails ---
+  sorcerer_circle: { display-name: "&5&lSorcerer's Circle", type: CIRCLE, particle: SPELL_WITCH, permission: "rltrails.trail.sorcerer_circle", options: { radius: 0.8, speed: 1.0 }, gui-item: { material: ENCHANTING_TABLE, lore: ["&7A magical ring follows your every step.", "", "{status}"] } }
+  dna_helix: { display-name: "&a&lDNA Helix", type: HELIX, particle: { name: REDSTONE, data: { color: "#32CD32", size: 1.0 } }, permission: "rltrails.trail.dna_helix", options: { radius: 0.7, speed: 1.5, strands: 2 }, gui-item: { material: LIME_DYE, lore: ["&7The building blocks of life spiral", "&7around you.", "", "{status}"] } }
+  frost_helix: { display-name: "&b&lFrost Helix", type: HELIX, particle: SNOWFLAKE, permission: "rltrails.trail.frost_helix", options: { radius: 0.6, speed: 1.0, strands: 1 }, gui-item: { material: ICE, lore: ["&7A spiral of chilling frost.", "", "{status}"] } }
+  void_vortex: { display-name: "&8&lVoid Vortex", type: VORTEX, particle: SMOKE_LARGE, permission: "rltrails.trail.void_vortex", options: { radius: 0.9, speed: 2.0, strands: 2 }, gui-item: { material: COAL_BLOCK, lore: ["&7A dark vortex pulls in the light", "&7around you.", "", "{status}"] } }
+  angel_wings: { display-name: "&f&lAngel Wings", type: WINGS, particle: { name: REDSTONE, data: { color: "#FFFFE0", size: 1.0 } }, permission: "rltrails.trail.angel_wings", options: { width: 1.2, speed: 0.8, density: 5 }, gui-item: { material: FEATHER, lore: ["&7Graceful wings of light follow you.", "", "{status}"] } }
+  demonic_wings: { display-name: "&4&lDemonic Wings", type: WINGS, particle: { name: REDSTONE, data: { color: "#4B0082", size: 1.2 } }, permission: "rltrails.trail.demonic_wings", options: { width: 1.3, speed: 1.0, density: 5 }, gui-item: { material: OBSIDIAN, lore: ["&7Shadowy wings of darkness follow you.", "", "{status}"] } }
+  guardian_sphere: { display-name: "&b&lGuardian Sphere", type: SPHERE, particle: CRIT_MAGIC, permission: "rltrails.trail.guardian_sphere", options: { radius: 1.0, speed: 1.2, density: 8 }, gui-item: { material: PRISMARINE_CRYSTALS, lore: ["&7A protective sphere of energy", "&7surrounds you.", "", "{status}"] } }
+  ground_wave: { display-name: "&e&lGround Wave", type: WAVE, particle: { name: REDSTONE, data: { color: "#FFD700", size: 1.2 } }, permission: "rltrails.trail.ground_wave", options: { radius: 2.5, speed: 2.0, density: 15 }, gui-item: { material: GOLD_INGOT, lore: ["&7A shockwave of energy expands", "&7from your feet.", "", "{status}"] } }
+
+  # --- PAGE 3: Legendary & Mystical Trails ---
+  storm_lord: { display-name: "&7&lStorm Lord's Fury", type: SPHERE, particle: CLOUD, permission: "rltrails.trail.storm_lord", options: { radius: 1.2, speed: 1.5, density: 10 }, gui-item: { material: LIGHTNING_ROD, lore: ["&7A chaotic storm surrounds you,", "&7crackling with energy.", "", "{status}"] } }
+  inferno_shield: { display-name: "&c&lInferno Shield", type: SPHERE, particle: FLAME, permission: "rltrails.trail.inferno_shield", options: { radius: 1.1, speed: 2.0, density: 12 }, gui-item: { material: MAGMA_BLOCK, lore: ["&7A swirling shield of fire protects you.", "", "{status}"] } }
+  tidal_wave: { display-name: "&3&lTidal Wave", type: WAVE, particle: WATER_SPLASH, permission: "rltrails.trail.tidal_wave", options: { radius: 3.0, speed: 1.5, density: 20 }, gui-item: { material: HEART_OF_THE_SEA, lore: ["&7A powerful wave of water expands", "&7from where you stand.", "", "{status}"] } }
+  arcane_runes: { display-name: "&d&lArcane Runes", type: CIRCLE, particle: ENCHANTMENT_TABLE, permission: "rltrails.trail.arcane_runes", options: { radius: 0.9, speed: 0.7 }, gui-item: { material: BOOKSHELF, lore: ["&7Ancient runes empower your steps.", "", "{status}"] } }
+  soul_vortex: { display-name: "&b&lSoul Vortex", type: VORTEX, particle: SOUL_FIRE_FLAME, permission: "rltrails.trail.soul_vortex", options: { radius: 0.8, speed: 1.5, strands: 2 }, gui-item: { material: SOUL_LANTERN, lore: ["&7Lost souls spiral around you.", "", "{status}"] } }
+  holy_blessing: { display-name: "&e&lHoly Blessing", type: CIRCLE, particle: TOTEM, permission: "rltrails.trail.holy_blessing", options: { radius: 0.8, speed: 1.2 }, gui-item: { material: TOTEM_OF_UNDYING, lore: ["&7A divine blessing follows you.", "", "{status}"] } }
+  forest_path: { display-name: "&2&lForest's Path", type: FOOTPRINT, particle: VILLAGER_HAPPY, permission: "rltrails.trail.forest_path", gui-item: { material: OAK_SAPLING, lore: ["&7Nature blooms where you walk.", "", "{status}"] } }
+  matrix_code: { display-name: "&a&lMatrix Code", type: VORTEX, particle: { name: REDSTONE, data: { color: "#00FF00", size: 1.0 } }, permission: "rltrails.trail.matrix_code", options: { radius: 0.8, speed: 2.5, strands: 3 }, gui-item: { material: LIME_STAINED_GLASS, lore: ["&7You are The One.", "", "{status}"] } }
+  love_aura: { display-name: "&d&lSphere of Love", type: SPHERE, particle: HEART, permission: "rltrails.trail.love_aura", options: { radius: 1.0, speed: 1.0, density: 6 }, gui-item: { material: PINK_TULIP, lore: ["&7Surround yourself with an aura of love.", "", "{status}"] } }
+
+  frost_lord_aura:
+    display-name: "&b&lFrost Lord's Aura"
+    type: SPHERE
+    particle: SNOWFLAKE
+    permission: "rltrails.trail.frost_lord_aura"
+    options: { radius: 1.2, speed: 0.8, density: 10 }
+    gui-item: { material: PACKED_ICE, lore: [ "&7A chilling aura of pure frost", "&7surrounds you.", "", "{status}" ] }
+  # --- PAGE 4: ELITE & MYTHICAL TRAILS ---
+  ying_yang:
+    display-name: "&f&lYing &8&lYang"
+    type: HELIX
+    particle: { name: REDSTONE, data: { color: "#FFFFFF", size: 1.0 } } # White strand
+    # Note: We will add the black strand in the code later for a dual-color effect
+    permission: "rltrails.trail.ying_yang"
+    options: { radius: 0.7, speed: 1.5, strands: 2 }
+    gui-item: { material: WHITE_DYE, lore: [ "&7The balance of light and dark", "&7spirals around you.", "", "{status}" ] }
+
+  lily_pads:
+    display-name: "&a&lLily Pads"
+    type: FOOTPRINT
+    particle: BLOCK_CRACK
+    data: { block-material: LILY_PAD }
+    permission: "rltrails.trail.lily_pads"
+    gui-item: { material: LILY_PAD, lore: [ "&7Leave a trail of lily pads", "&7where you walk.", "", "{status}" ] }
+
+  music_notes_aura:
+    display-name: "&e&lMusical Aura"
+    type: CIRCLE
+    particle: NOTE
+    permission: "rltrails.trail.music_notes_aura"
+    options: { radius: 0.9, speed: 1.5 }
+    gui-item: { material: JUKEBOX, lore: [ "&7Musical notes dance around your feet.", "", "{status}" ] }
+
+  emerald_twister:
+    display-name: "&a&lEmerald Twister"
+    type: VORTEX
+    particle: VILLAGER_HAPPY
+    permission: "rltrails.trail.emerald_twister"
+    options: { radius: 0.8, speed: 2.2, strands: 2 }
+    gui-item: { material: EMERALD_BLOCK, lore: [ "&7A vortex of good fortune.", "", "{status}" ] }
+
+  super Saiyan_aura:
+    display-name: "&e&lSuper Saiyan Aura"
+    type: SPHERE
+    particle: { name: REDSTONE, data: { color: "#FFD700", size: 1.5 } } # Gold
+    permission: "rltrails.trail.super_saiyan_aura"
+    options: { radius: 1.0, speed: 3.0, density: 6 }
+    gui-item: { material: GOLD_BLOCK, lore: [ "&7Your power level is over 9000!", "", "{status}" ] }
+
+  toxic_spill:
+    display-name: "&2&lToxic Spill"
+    type: FOOTPRINT
+    particle: ITEM_SLIME
+    permission: "rltrails.trail.toxic_spill"
+    gui-item: { material: SLIME_BLOCK, lore: [ "&7Leave a trail of toxic waste.", "", "{status}" ] }
+
+  black_hole:
+    display-name: "&8&lBlack Hole"
+    type: SPHERE
+    particle: SQUID_INK
+    permission: "rltrails.trail.black_hole"
+    options: { radius: 0.5, speed: 2.5, density: 15 }
+    gui-item: { material: BLACK_WOOL, lore: [ "&7A singularity of immense gravity.", "", "{status}" ] }
+
+  magical_wings:
+    display-name: "&d&lMagical Wings"
+    type: WINGS
+    particle: ENCHANTMENT_TABLE
+    permission: "rltrails.trail.magical_wings"
+    options: { width: 1.2, speed: 1.0, density: 4 }
+    gui-item: { material: AMETHYST_SHARD, lore: [ "&7Wings woven from pure magic.", "", "{status}" ] }
+
+  rain_cloud:
+    display-name: "&9&lRain Cloud"
+    type: SPHERE
+    particle: DRIPPING_WATER
+    permission: "rltrails.trail.rain_cloud"
+    options: { radius: 0.6, speed: 0, density: 5 }
+    # Note: We will add a cloud particle in the code to make it look like a real cloud
+    gui-item: { material: LIGHT_BLUE_WOOL, lore: [ "&7A personal rain cloud follows you.", "", "{status}" ] }
+
+  # --- PAGE 5: ULTIMATE & MYTHICAL TRAILS ---
+  arcane_shield:
+    display-name: "&b&lArcane Shield"
+    type: SPHERE # We will use a special handler, type is just a base
+    particle: CRIT_MAGIC
+    permission: "rltrails.trail.arcane_shield"
+    options: { radius: 1.0, speed: 1.5, density: 20 }
+    gui-item: { material: SHIELD, lore: ["&7A protective shield of arcane magic", "&7deflects all harm.", "", "{status}"] }
+
+  galaxy_sphere:
+    display-name: "&5&lGalaxy Sphere"
+    type: SPHERE # Special handler will be used
+    particle: SQUID_INK # Base particle for the void
+    permission: "rltrails.trail.galaxy_sphere"
+    options: { radius: 1.2, speed: 0.5, density: 15 }
+    gui-item: { material: END_PORTAL_FRAME, lore: ["&7Hold a miniature galaxy in your aura.", "", "{status}"] }
+
+  rainbow_wings:
+    display-name: "&cR&6a&ei&an&9b&do&5w &fWings"
+    type: WINGS
+    particle: { name: REDSTONE, data: { color: "RGB", size: 1.1 } } # The magic is here!
+    permission: "rltrails.trail.rainbow_wings"
+    options: { width: 1.2, speed: 0.8, density: 5 }
+    gui-item: { material: BEACON, lore: ["&7Soar with wings of pure light.", "", "{status}"] }
+
+  fire_wings:
+    display-name: "&6&lFire Wings"
+    type: WINGS
+    particle: FLAME
+    permission: "rltrails.trail.fire_wings"
+    options: { width: 1.3, speed: 1.2, density: 6 }
+    gui-item: { material: BLAZE_ROD, lore: ["&7Wings forged in volcanic fire.", "", "{status}"] }
+
+  enchanted_helix:
+    display-name: "&d&lEnchanted Helix"
+    type: HELIX
+    particle: ENCHANTMENT_TABLE
+    permission: "rltrails.trail.enchanted_helix"
+    options: { radius: 0.7, speed: 1.8, strands: 2 }
+    gui-item: { material: EXPERIENCE_BOTTLE, lore: ["&7A spiral of potent enchantments.", "", "{status}"] }
+
+  music_wave:
+    display-name: "&e&lMusic Wave"
+    type: WAVE
+    particle: NOTE
+    permission: "rltrails.trail.music_wave"
+    options: { radius: 2.5, speed: 1.8, density: 12 }
+    gui-item: { material: MUSIC_DISC_CAT, lore: ["&7Create ripples of music as you walk.", "", "{status}"] }
+
+  creeper_path:
+    display-name: "&a&lCreeper's Path"
+    type: FOOTPRINT
+    particle: BLOCK_CRACK
+    data: { block-material: CREEPER_HEAD }
+    permission: "rltrails.trail.creeper_path"
+    gui-item: { material: CREEPER_HEAD, lore: ["&7That's a very nice trail you have there...", "", "{status}"] }
+
+  frozen_walk:
+    display-name: "&b&lFrozen Walk"
+    type: FOOTPRINT
+    particle: BLOCK_CRACK
+    data: { block-material: FROSTED_ICE }
+    permission: "rltrails.trail.frozen_walk"
+    gui-item: { material: PACKED_ICE, lore: ["&7Everything you touch turns to ice.", "", "{status}"] }
+
+  poison_ivy:
+    display-name: "&2&lPoison Ivy"
+    type: FOOTPRINT
+    particle: BLOCK_CRACK
+    data: { block-material: VINE }
+    permission: "rltrails.trail.poison_ivy"
+    gui-item: { material: VINE, lore: ["&7A deadly, beautiful trail of nature.", "", "{status}"] }

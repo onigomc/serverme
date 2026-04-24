@@ -1,0 +1,46 @@
+# rlTrails - Enhanced Messages File
+# Placeholders: {player}, {trail}, {target}, {permission}
+
+prefix: "&8[&bRL-Trails&8] &r"
+
+# General Messages
+no-permission: "&c✖ &cAccess Denied. You lack the required permission."
+player-only-command: "&cThis command must be executed by a player in-game."
+player-not-found: "&cCould not find a player named '&e{target}&c'. Are they online?"
+trail-not-found: "&cThe trail '&e{trail}&c' does not exist. Please check your spelling."
+
+# Command Messages
+reload-success: "&a★ &bReload Complete! &7All configurations and trails are now up to date."
+trail-set:
+  - "&bTrail Activated &8» {trail}"
+  - "&7Use &e/trails off&7 to disable it."
+trail-set-other: "&a✔ &7You have set &b{target}'s&7 trail to {trail}&7."
+trail-cleared: "&eTrail Deactivated. &7You are no longer leaving a trail."
+trail-cleared-other: "&e✔ &7You have cleared &b{target}'s&7 active trail."
+gui-opened: "&7Opening the Trail Selector..."
+
+# Admin GUI Messages
+admin-gui-opened: "&cOpening player management panel..."
+admin-set-trail: "&a✔ &7You set &b{target}'s&7 trail to {trail}&7."
+admin-cleared-trail: "&e✔ &7You cleared &b{target}'s&7 trail."
+target-trail-set-by-admin: "&b★ &7Your trail was set to {trail} &7by an admin."
+target-trail-cleared-by-admin: "&b★ &7Your trail was cleared by an admin."
+
+# GUI Messages
+gui-lore-status-selected: "&a✔ &lSELECTED"
+gui-lore-status-unlocked: "&e▶ &oClick to select!"
+
+# Help Message (Formatted for a better look)
+# The plugin will send these lines one by one.
+help-message:
+  - "&8&m                                                                "
+  - "                    &b&lrlTrails &8- &7Command Help"
+  - ""
+  - " &b/trails &8- &7Open the main trail selection menu."
+  - " &b/trails off &8- &7Disable your currently active trail."
+  - ""
+  - " &cAdmin Commands:"
+  - " &b/trails reload &8- &7Reload the plugin's configuration files."
+  - " &b/trails set <player> <trail> &8- &7Set a trail for another player."
+  - " &b/trails admin &8- &7Open a admin mangement gui"
+  - "&8&m                                                                "

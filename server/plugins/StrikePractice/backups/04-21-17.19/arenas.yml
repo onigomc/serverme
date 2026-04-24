@@ -1,0 +1,57 @@
+arenas:
+- ==: Arena
+  loc2:
+    ==: Location
+    world: Arenas
+    x: 49.665018001380375
+    y: 1.7429278770994465
+    z: 35.74648546159883
+    pitch: 7.800002
+    yaw: 3.0517578E-4
+  corner1:
+    ==: Location
+    world: Arenas
+    x: 113.21197076375515
+    y: 38.26576391315282
+    z: 156.02820750279594
+    pitch: 34.80001
+    yaw: 134.69965
+  corner2:
+    ==: Location
+    world: Arenas
+    x: -3.838753211357666
+    y: -8.822376332928632
+    z: -2.071138537097962
+    pitch: -19.949923
+    yaw: -44.400818
+  loc1:
+    ==: Location
+    world: Arenas
+    x: 50.10692484046495
+    y: 2.116493903510161
+    z: 105.97145972565843
+    pitch: 12.749992
+    yaw: -178.95013
+  display-name: §aGoblinStadion
+  center:
+    ==: Location
+    world: Arenas
+    x: 49.664725800341
+    y: 1.158139272551278
+    z: 71.08658498124646
+    pitch: 7.800002
+    yaw: 3.0517578E-4
+  name: classic
+  icon:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: LIME_CONCRETE_POWDER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"GoblinStadion","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":false}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+  kits:
+  - classicpvp
+  - classicpvpcopy

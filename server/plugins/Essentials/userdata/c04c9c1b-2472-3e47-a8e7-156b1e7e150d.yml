@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.119.248.79
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1776989608343
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1777029834245
+  login: 1777029667626
+money: '-822.0'
+last-account-name: agelea_
+lastlocation:
+  world: 6dd41c52-0c4d-4659-ba48-dd5f7d0d0a9b
+  world-name: kitsroom
+  x: 10.875715232464191
+  y: 21.0
+  z: -6.530446100254696
+  yaw: -90.15010070800781
+  pitch: 8.549860000610352
+logoutlocation:
+  world: e4ffb02b-7620-4695-af0d-ead2244aed4e
+  world-name: world
+  x: -1.1649911380914915
+  y: 78.33988074399774
+  z: -5.196877544052041
+  yaw: -9.749922752380371
+  pitch: 21.29998207092285

@@ -1,0 +1,69 @@
+language-items:
+- ==: LanguageItem
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: BLUE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§9§lSuomi"'
+      Damage: 0
+  language: suomi
+  slot: 15
+- ==: LanguageItem
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHER_STAR
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§9§lEnglish"'
+  language: English
+  slot: 9
+- ==: LanguageItem
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHER_BRICK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§9§lNederlands"'
+  language: nederlands
+  slot: 13
+- ==: LanguageItem
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: ORANGE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§9§lEspañol"'
+      Damage: 0
+  language: spanish
+  slot: 10
+- ==: LanguageItem
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: NETHER_BRICK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§9§lItaliano"'
+  language: italiano
+  slot: 12
+- ==: LanguageItem
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    v: 3953
+    type: WHITE_WOOL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§9§lFrançais"'
+  language: français
+  slot: 11
